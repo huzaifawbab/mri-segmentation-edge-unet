@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Virtual Environment
+.venv/
+
+# MLflow & Model Weights
+mlruns/
+*.pth
+*.pt
+*.onnx
+
+# Raw & Processed Data (Handled by DVC)
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
