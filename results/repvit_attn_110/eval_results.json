@@ -1,0 +1,118 @@
+{
+  "checkpoint": "/content/drive/MyDrive/brisc_runs/repvit_attn_110/best_model.pt",
+  "split": "test",
+  "threshold": 0.5,
+  "backbone": "repvit_m0_9.dist_450e_in1k",
+  "decoder_attention": [
+    true,
+    true,
+    false
+  ],
+  "metrics": {
+    "overall": {
+      "n_samples": 860,
+      "dice": 0.864143967628479,
+      "dice_std": 0.18603815138339996,
+      "iou": 0.7940594553947449,
+      "iou_std": 0.20783044397830963,
+      "precision": 0.8724278211593628,
+      "precision_std": 0.19208937883377075,
+      "recall": 0.8829877972602844,
+      "recall_std": 0.1898702085018158
+    },
+    "per_tumor_type": {
+      "glioma": {
+        "n_samples": 254,
+        "dice": 0.7636793851852417,
+        "dice_std": 0.26926684379577637,
+        "iou": 0.6766723394393921,
+        "iou_std": 0.2766662538051605,
+        "precision": 0.8044150471687317,
+        "precision_std": 0.2699892520904541,
+        "recall": 0.7746328711509705,
+        "recall_std": 0.2777988612651825
+      },
+      "meningioma": {
+        "n_samples": 306,
+        "dice": 0.9443580508232117,
+        "dice_std": 0.06119254231452942,
+        "iou": 0.8997262120246887,
+        "iou_std": 0.08984974026679993,
+        "precision": 0.9533056020736694,
+        "precision_std": 0.06262320280075073,
+        "recall": 0.9413304328918457,
+        "recall_std": 0.07609997689723969
+      },
+      "pituitary": {
+        "n_samples": 300,
+        "dice": 0.8673854470252991,
+        "dice_std": 0.13817603886127472,
+        "iou": 0.7856669425964355,
+        "iou_std": 0.1669864058494568,
+        "precision": 0.847516655921936,
+        "precision_std": 0.17052549123764038,
+        "recall": 0.915218710899353,
+        "recall_std": 0.13365541398525238
+      }
+    },
+    "brisc_benchmark": {
+      "macro_dice": 0.8584742943445841,
+      "macro_miou": 0.7873551646868387,
+      "weighted_dice": 0.8641439087169115,
+      "weighted_miou": 0.7940593928791756
+    }
+  },
+  "fusion_verification": {
+    "max_abs_logit_diff": 0.001232147216796875,
+    "mean_abs_logit_diff": 9.944398698280565e-06,
+    "tolerance": 0.0001,
+    "passed": false
+  },
+  "efficiency": {
+    "unfused": {
+      "device": "cuda",
+      "batch_size": 1,
+      "img_size": 256,
+      "amp": false,
+      "params": 5029503,
+      "params_m": 5.0295,
+      "gflops_bs1": 2.8723,
+      "gmacs_bs1": 1.4361,
+      "latency_mean_ms": 15.734,
+      "latency_median_ms": 15.275,
+      "latency_p95_ms": 17.91,
+      "fps": 63.56,
+      "peak_vram_mb": 131.84
+    },
+    "reparameterized": {
+      "device": "cuda",
+      "batch_size": 1,
+      "img_size": 256,
+      "amp": false,
+      "params": 4993767,
+      "params_m": 4.9938,
+      "gflops_bs1": 2.8689,
+      "gmacs_bs1": 1.4345,
+      "latency_mean_ms": 10.11,
+      "latency_median_ms": 9.82,
+      "latency_p95_ms": 11.847,
+      "fps": 98.91,
+      "peak_vram_mb": 131.4
+    },
+    "reparameterized_cpu": {
+      "device": "cpu",
+      "batch_size": 1,
+      "img_size": 256,
+      "amp": false,
+      "params": 4993767,
+      "params_m": 4.9938,
+      "gflops_bs1": 2.8689,
+      "gmacs_bs1": 1.4345,
+      "latency_mean_ms": 127.431,
+      "latency_median_ms": 126.016,
+      "latency_p95_ms": 138.876,
+      "fps": 7.85,
+      "peak_vram_mb": null
+    }
+  }
+}
