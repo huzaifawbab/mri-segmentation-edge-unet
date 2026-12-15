@@ -221,17 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-# Virtual Environment
-.venv/
-
-# MLflow & Model Weights
-mlruns/
+# ML / PyTorch artifacts
 *.pth
 *.pt
+*.ckpt
 *.onnx
+checkpoints/
+runs/
+outputs/
+wandb/
 
-# Raw & Processed Data (Handled by DVC)
-/data/raw/*
-!/data/raw/.gitkeep
-/data/processed/*
-!/data/processed/.gitkeep
+# Datasets (preserve empty folders via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
