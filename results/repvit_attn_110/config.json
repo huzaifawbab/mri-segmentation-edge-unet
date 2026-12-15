@@ -1,0 +1,29 @@
+{
+  "data_dir": "/content/data/brisc2025/segmentation_task",
+  "output_dir": "/content/drive/MyDrive/brisc_runs/repvit_attn_110",
+  "backbone": "repvit_m0_9.dist_450e_in1k",
+  "pretrained": true,
+  "decoder_attention": [
+    true,
+    true,
+    false
+  ],
+  "batch_size": 16,
+  "val_split": 0.15,
+  "num_workers": 2,
+  "epochs": 50,
+  "lr": 0.0003,
+  "encoder_lr_scale": 0.3,
+  "min_lr_ratio": 0.01,
+  "weight_decay": 0.01,
+  "warmup_epochs": 5,
+  "grad_clip_norm": 1.0,
+  "bce_weight": 0.5,
+  "dice_weight": 0.5,
+  "pos_weight": null,
+  "patience": 12,
+  "min_delta": 0.0001,
+  "amp_dtype": "fp16",
+  "seed": 42,
+  "resume": null
+}

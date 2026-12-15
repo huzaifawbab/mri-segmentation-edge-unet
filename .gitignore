@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ML / PyTorch artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+checkpoints/
+runs/
+outputs/
+wandb/
+
+# Datasets (preserve empty folders via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep

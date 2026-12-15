@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or architecture in your research, please cite it using these metadata."
+title: "HyperEdgeLMAUNet: Explainable Lightweight Attention U-Net for Edge MRI Brain Tumor Segmentation"
+type: software
+authors:
+  - family-names: "Saeed"
+    given-names: "Malik Huzaifa"
+repository-code: "https://github.com/huzaifawbab/mri-segmentation-edge-unet"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-15"
+keywords:
+  - brain-tumor-segmentation
+  - medical-image-segmentation
+  - edge-ai
+  - repvit
+  - grad-cam
+  - brisc-2025
