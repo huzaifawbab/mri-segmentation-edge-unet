@@ -1,6 +1,6 @@
 # HyperEdgeLMAUNet: Explainable Lightweight Attention U-Net for Edge MRI Brain Tumor Segmentation
 
-Official PyTorch implementation of **HyperEdgeLMAUNet**, a structurally reparameterizable hybrid CNN–Transformer U-Net for T1-weighted MRI brain tumor segmentation on **BRISC 2025** with **Grad-CAM++** clinical interpretability.
+Official PyTorch implementation of **HyperEdgeLMAUNet**, a structurally reparameterizable ViT-inspired lightweight attention U-Net for T1-weighted MRI brain tumor segmentation on **BRISC 2025** with **Grad-CAM++** clinical interpretability.
 
 ![Grad-CAM++ Qualitative Predictions](assets/figures/qualitative_gradcam_grid.png)
 
